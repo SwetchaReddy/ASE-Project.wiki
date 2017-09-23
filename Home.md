@@ -4,4 +4,5 @@ Smart Spending System
 
 Below is the Increment 1 report.
 
-https://github.com/SwetchaReddy/ASE-Project/blob/master/ProjectIncrement1.docx
+https://github.com/SwetchaReddy/ASE-Project/blob/master/Documentation/ProjectIncrement1.docx
+
