@@ -1,22 +1,14 @@
-> # ## INCREMENT REPORT 2 FOR SMART SPENDING SYSTEM
+> # INCREMENT REPORT 2 FOR SMART SPENDING SYSTEM
 
+`## PROJECT PLAN`
 
-### PROJECT PLAN
+`### ZENHUB`
 
-### ZENHUB
-
-### ISSUES
-
-
-
+`ISSUES`
 
 ![](https://github.com/SwetchaReddy/ASE-Project/blob/Avinash/Documentation/increment%202/BOARD.PNG)
 
-
-
-
-
-### CLOSED ISSUES
+`CLOSED ISSUES`
 
 
 
